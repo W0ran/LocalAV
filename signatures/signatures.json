@@ -1,0 +1,5 @@
+{
+  "44d88612fea8a8f36de82e1278abb02f": {"name": "EICAR-Test-File", "severity": "low", "description": "Стандартный тест-файл антивируса. Не реальная угроза."},
+  "275a021bbfb6489e54d471899f7db9d1663fc695ec2fe2a2c4538aabf651fd0f": {"name": "EICAR-Test-File-SHA256", "severity": "low", "description": "Стандартный тест-файл антивируса (SHA256)."},
+  "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855": {"name": "EmptyFile-Suspicious", "severity": "low", "description": "Пустой файл — возможно, заглушка вредоноса."}
+}
