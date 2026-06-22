@@ -152,3 +152,13 @@ LocalAV/
 ## License
 
 MIT
+
+---
+
+## Author
+
+**Yerkebulan Rakhymbay** — QA Engineer & Systems Analyst
+
+- LinkedIn: [linkedin.com/in/yerkebulan-rakhymbay-29444336a](https://www.linkedin.com/in/yerkebulan-rakhymbay-29444336a/)
+- GitHub: [github.com/W0ran](https://github.com/W0ran)
+- Email: woran.96.kaz.kz@gmail.com
